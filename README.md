@@ -186,12 +186,18 @@ python -m pip install --upgrade requests
 # Or: python -m pip install -r requirements.txt --upgrade
 ```
 
-### Updating Browser Tools (if re-capturing needed)
-
-```powershell
+### 1. Install RAE
 uv tool install reverse-api-engineer
-# Then follow docs/CHROME_MCP_SETUP.md to re-capture a fresh .env
-```
+
+### 2. Clone the methodology repository
+git clone https://github.com/hermantcypolyu/ReverseEngineering-WebScraping.git
+
+### 3. Enter the project
+cd ReverseEngineering-WebScraping
+
+### 4. Follow the complete setup guide
+# docs/CHROME_MCP_SETUP.md
+
 
 ### Verifying the Repository After Updates
 
