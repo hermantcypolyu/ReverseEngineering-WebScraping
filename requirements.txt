@@ -1,0 +1,2 @@
+# Runtime dependency for scripts/on_this_moodle/api_client.py and download_video.py
+requests>=2.31,<3

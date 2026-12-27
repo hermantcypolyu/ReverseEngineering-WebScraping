@@ -1,0 +1,42 @@
+# === Secrets — never commit ===
+.env
+**/.env
+!.env.example
+
+# === Local environments ===
+.venv/
+venv/
+env/
+
+# === Python caches ===
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# === Downloads and partial files ===
+downloads/
+*.part
+*.mp4
+
+# === Capture artifacts and logs ===
+rae-run*
+*.log
+*.har
+
+# === OS / editor noise ===
+.DS_Store
+Thumbs.db
+node_modules/
+
+# === Large media (Git LFS recommended) ===
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.webm
+
+# === IDE / workspace ===
+.idea/
+.vscode/
+*.swp
+*.swo
